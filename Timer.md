@@ -46,7 +46,6 @@ Duration | Whole number | Must be greater than 0
 <ul>
 <li>Type <code>y</code> to run the timer again from the mode selection screen.</li>
 <li>Type anything else to return to the main directory prompt.</li>
-</ul>
-</body></html><!--EndFragment-->
+</ul></body></html><!--EndFragment-->
 </body>
 </html>
