@@ -47,11 +47,6 @@ Duration | Whole number | Must be greater than 0
 <li>Type <code>y</code> to run the timer again from the mode selection screen.</li>
 <li>Type anything else to return to the main directory prompt.</li>
 </ul>
-<hr>
-<h2>Related Tools</h2>
-<ul>
-<li><a href="https://claude.ai/chat/Stopwatch">Stopwatch</a> — if you need to measure elapsed time rather than count down</li>
-<li><a href="https://claude.ai/chat/Tally-Counter">Tally Counter</a> — if you need to manually track a count</li>
-</ul></body></html><!--EndFragment-->
+</body></html><!--EndFragment-->
 </body>
 </html>
