@@ -17,7 +17,7 @@ python main.py
 </ul>
 <hr>
 <h2>Tools</h2>
-
+<p>To read more about each tool, look up the appropriate page in the sidebar at the right of the page.</p>
 Tool | Short Command | Description
 -- | -- | --
 Timer | tmr | Countdown and interval timer
