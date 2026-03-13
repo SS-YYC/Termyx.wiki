@@ -46,17 +46,6 @@ Random Number Generator | rng | Generate a random number between two limits
 <li>💬 <a href="https://discord.gg/eJqdyjRv">Join the Discord Server</a> — post in the support or feedback channels</li>
 <li>🐛 <a href="https://github.com/SS-YYC/Termyx">Open an Issue on GitHub</a> — for bug reports and feature requests</li>
 </ul>
-<hr>
-<h2>In the Works</h2>
-<p>Features currently planned for future releases:</p>
-<ul>
-<li><strong>Unit Converter</strong> — convert between units of length, mass, and temperature</li>
-<li><strong>Dice Roller</strong> — roll standard tabletop dice (d4, d6, d8, d10, d12, d20, d100)</li>
-<li><strong>Pomodoro Timer</strong> — alternating work and break intervals to help with productivity</li>
-<li><strong>Extended Calculator</strong> — percentages, square roots, and more</li>
-<li><strong>GUI</strong> — a graphical interface for Termyx</li>
-</ul>
-<hr>
 <p><em>Termyx is licensed under the <a href="https://www.gnu.org/licenses/gpl-3.0.en.html">GNU General Public License v3.0</a>.</em></p></body></html><!--EndFragment-->
 </body>
 </html>
