@@ -48,7 +48,7 @@ The timer will then count down live in the terminal, updating each second:
 
 ### Interval (`int`)
 
-Counts down from a starting number to an end number in custom steps, with a configurable delay between each step. Useful for things like counting down reps, intervals, or any custom sequence.
+Counts down from a starting number to an end number in custom steps, with a configurable delay between each step. Useful for things like counting down reps, intervals, or any custom sequence. When the timer reaches zero, the app prints Completed! and sounds a beep five times to alert you.
 
 **Usage:**
 ```
