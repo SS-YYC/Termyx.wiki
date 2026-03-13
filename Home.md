@@ -2,7 +2,7 @@
 <body>
 <!--StartFragment--><html><head></head><body><h1>Welcome to the Termyx Wiki</h1>
 <p><strong>Termyx</strong> is a lightweight, all-in-one command-line interface (CLI) application built in Python, designed for quick, practical tasks directly from your terminal.</p>
-<p>Current stable version: <strong>1.4.0</strong></p>
+<p>Current stable version: <strong>1.4.1</strong></p>
 <hr>
 <h2>Getting Started</h2>
 <p>If you haven't already, head over to the <a href="https://github.com/SS-YYC/Termyx">Termyx GitHub</a> to download the latest release. Once downloaded and extracted, install the one dependency and run the app:</p>
