@@ -2,7 +2,7 @@
 <body>
 <!--StartFragment--><html><head></head><body><h1>Welcome to the Termyx Wiki</h1>
 <p><strong>Termyx</strong> is a lightweight, all-in-one command-line interface (CLI) application built in Python, designed for quick, practical tasks directly from your terminal.</p>
-<p>Current stable version: <strong>1.5.0</strong></p>
+<p>Current stable version: <strong>1.6.0</strong></p>
 <hr>
 <h2>Getting Started</h2>
 <p>If you haven't already, head over to the <a href="https://github.com/SS-YYC/Termyx">Termyx GitHub</a> to download the latest release. Once downloaded and extracted, install the one dependency and run the app:</p>
@@ -23,11 +23,12 @@ Tool | Short Command | Description
 -- | -- | --
 Timer | tmr | Countdown and interval timer
 Stopwatch | sw | Track elapsed time
-Calculator | calc | Arithmetic including exponents, square root, and percentage
+Calculator | calc | Arithmetic including exponents, floor division, square root, and percentage
 Tally Counter | tly | Increment a count by pressing Enter
-System Stats | sys | Live CPU and RAM usage monitor
+System Stats | sys | Live CPU, RAM, disk, and battery monitor
 Random Number Generator | rng | Generate a random number between two limits
 Dice Roller | dice | Roll virtual dice with customizable sides and quantities
+Unit Converter | uc | Convert between units of length, mass, and temperature
 
 
 <hr>
