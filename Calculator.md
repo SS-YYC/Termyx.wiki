@@ -14,7 +14,7 @@
 <h2>Usage</h2>
 <pre><code>Please enter your first number:
 &gt; 10
-Please enter the operation you would like to perform (+, -, *, /, **)
+Please enter the operation you would like to perform (+, -, *, /, **, sqrt, %)
 &gt; *
 Please enter your second number:
 &gt; 5
@@ -30,6 +30,8 @@ Subtraction | - |  
 Multiplication | * |  
 Division | / | Cannot divide by zero
 Exponent | ** | See restrictions below
+Square Root | sqrt | Applied to the first number only
+Percentage | % | Calculates num2% of num1
 
 
 <hr>
@@ -40,6 +42,19 @@ Exponent | ** | See restrictions below
 <li><strong>A negative number raised to a fractional power</strong> — not supported (would produce a complex number)</li>
 </ul>
 <p>All other exponent combinations are valid, including negative exponents on non-zero bases and fractional exponents on positive numbers.</p>
+<hr>
+<h2>Square Root</h2>
+<p><code>sqrt</code> only requires a first number — you will not be asked for a second number. The square root of a negative number is not supported.</p>
+<hr>
+<h2>Percentage</h2>
+<p><code>%</code> calculates what num2% of num1 is. For example:</p>
+<pre><code>Please enter your first number:
+&gt; 200
+&gt; %
+Please enter the percentage you would like to calculate. e.g., 50 for 50%:
+&gt; 25
+Your answer is 50.0
+</code></pre>
 <hr>
 <h2>After the Calculation</h2>
 <p>Once a result is displayed, you will be asked:</p>
