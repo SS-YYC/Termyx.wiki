@@ -1,49 +1,35 @@
-# Download
-
-This page walks you through everything you need to get Termyx running on your machine.
-
----
-
-## Requirements
-
-**Python 3.8 or higher**
-
-Termyx is built in Python. If you don't have it installed, download it from [[python.org](https://www.python.org/downloads/)](https://www.python.org/downloads/).
-
-> **Important:** During installation, make sure to check **"Add Python to PATH"**. Without this, you won't be able to run Python from the command line.
-
-To verify Python is installed correctly, open a terminal and run:
-```
-python --version
-```
-You should see something like `Python 3.11.0`. If you get an error, Python is either not installed or not on your PATH.
-
----
-
-**psutil**
-
-Required for the System Stats tool. Once Python is installed, run:
-```
-pip install psutil
-```
-
----
-
-## Downloading Termyx
-
-1. Go to the [[Termyx GitHub releases page](https://github.com/SS-YYC/Termyx/releases)](https://github.com/SS-YYC/Termyx/releases)
-2. Find the latest release at the top of the page
-3. Under **Assets**, click the `.zip` file to download it (e.g. `Version_1.6.0-stable.zip`)
-4. Once downloaded, right-click the `.zip` file and select **Extract All** to a location of your choice
-
----
-
-## File Structure
-
-After extracting you should see a folder like this:
-
-```
-Version_1.6.0-stable/
+<html>
+<body>
+<!--StartFragment--><html><head></head><body><h1>Download</h1>
+<p>This page walks you through everything you need to get Termyx running on your machine.</p>
+<hr>
+<h2>Requirements</h2>
+<p>Before downloading, make sure you have the following:</p>
+<p><strong>Python 3.8 or higher</strong></p>
+<p>Termyx is built in Python. If you don't have it installed, download it from <a href="https://www.python.org/downloads/">python.org</a>.</p>
+<blockquote>
+<p><strong>Important:</strong> During installation, make sure to check <strong>"Add Python to PATH"</strong>. Without this, you won't be able to run Python from the command line.</p>
+</blockquote>
+<p>To verify Python is installed correctly, open a terminal and run:</p>
+<pre><code>python --version
+</code></pre>
+<p>You should see something like <code>Python 3.11.0</code>. If you get an error, Python is either not installed or not on your PATH.</p>
+<p><strong>psutil</strong></p>
+<p>Required for the System Stats tool. Once Python is installed, run:</p>
+<pre><code>pip install psutil
+</code></pre>
+<hr>
+<h2>Downloading Termyx</h2>
+<ol>
+<li>Go to the <a href="https://github.com/SS-YYC/Termyx/releases">Termyx GitHub releases page</a></li>
+<li>Find the latest release at the top of the page</li>
+<li>Under <strong>Assets</strong>, click the <code>.zip</code> file to download it (e.g. <code>Version_1.6.0-stable.zip</code>)</li>
+<li>Once downloaded, right-click the <code>.zip</code> file and select <strong>Extract All</strong> to a location of your choice</li>
+</ol>
+<hr>
+<h2>File Structure</h2>
+<p>After extracting you should see a folder like this:</p>
+<pre><code>Version_1.6.0-stable/
 ├── main.py
 ├── changelog.md
 └── Tools/
@@ -56,70 +42,44 @@ Version_1.6.0-stable/
     ├── rng.py
     ├── dice.py
     └── unit_conv.py
-```
+</code></pre>
+<p><code>main.py</code> is the entry point — this is the file you run. The <code>Tools/</code> folder contains each tool as its own Python file.</p>
+<blockquote>
+<p><strong>Important:</strong> Do not move, rename, or delete any of these files. The app will not work if the folder structure is changed.</p>
+</blockquote>
+<hr>
+<h2>Running Termyx</h2>
+<ol>
+<li>Open your terminal (Command Prompt or PowerShell on Windows)</li>
+<li>Navigate to the extracted folder using the <code>cd</code> command:</li>
+</ol>
+<pre><code>cd C:\Users\YourName\Downloads\Version_1.6.0-stable
+</code></pre>
+<ol start="3">
+<li>Run the app:</li>
+</ol>
+<pre><code>python main.py
+</code></pre>
+<p>If everything is set up correctly you should see the Termyx splash screen.</p>
+<hr>
+<h2>Troubleshooting</h2>
 
-`main.py` is the entry point — this is the file you run. The `Tools/` folder contains each tool as its own Python file.
+Problem | Fix
+-- | --
+python is not recognized | Python is not on your PATH. Reinstall from python.org and check "Add Python to PATH" during setup. Alternatively try python3 instead of python.
+ModuleNotFoundError: No module named 'psutil' | Run pip install psutil in your terminal and try again.
+ModuleNotFoundError: No module named 'Tools' | You are running main.py from the wrong directory. Navigate inside the Version_x.x.x-stable folder first: cd C:\path\to\Version_1.6.0-stable then run python main.py.
+The app opens and closes immediately | You may have double-clicked main.py. Always run it from the terminal with python main.py.
 
-> **Important:** Do not move, rename, or delete any of these files. The app will not work if the folder structure is changed.
 
----
-
-## Running Termyx
-
-1. Open your terminal (Command Prompt or PowerShell on Windows)
-2. Navigate to the extracted folder using the `cd` command. For example:
-```
-cd C:\Users\YourName\Downloads\Version_1.6.0-stable
-```
-3. Run the app:
-```
-python main.py
-```
-
-If everything is set up correctly you should see the Termyx splash screen.
-
----
-
-## Troubleshooting
-
-**`python` is not recognized**
-
-Python is not on your PATH. Reinstall Python from [[python.org](https://www.python.org/downloads/)](https://www.python.org/downloads/) and make sure to check **"Add Python to PATH"** during setup. Alternatively, try running `python3` instead of `python`.
-
----
-
-**`ModuleNotFoundError: No module named 'psutil'`**
-
-Run the following and try again:
-```
-pip install psutil
-```
-
----
-
-**`ModuleNotFoundError: No module named 'Tools'`**
-
-You are running `main.py` from the wrong directory. Make sure your terminal is navigated inside the `Version_x.x.x-stable` folder, not a parent folder. Double check with:
-```
-cd C:\path\to\Version_1.6.0-stable
-python main.py
-```
-
----
-
-**The app opens and closes immediately**
-
-You may have double-clicked `main.py` instead of running it from a terminal. Always run it via the terminal with `python main.py`.
-
----
-
-## Staying Up to Date
-
-There is no auto-updater — you will need to download and extract new versions manually. Always download the latest release from the [[releases page](https://github.com/SS-YYC/Termyx/releases)](https://github.com/SS-YYC/Termyx/releases) to get the newest features and bug fixes.
-
----
-
-## Still need help?
-
-- 💬 [[Join the Discord Server](https://discord.gg/eJqdyjRv)](https://discord.gg/eJqdyjRv)
-- 🐛 [[Open an Issue on GitHub](https://github.com/SS-YYC/Termyx)](https://github.com/SS-YYC/Termyx)
+<hr>
+<h2>Staying Up to Date</h2>
+<p>There is no auto-updater — you will need to download and extract new versions manually. Always download the latest release from the <a href="https://github.com/SS-YYC/Termyx/releases">releases page</a> to get the newest features and bug fixes.</p>
+<hr>
+<h2>Still need help?</h2>
+<ul>
+<li>💬 <a href="https://discord.gg/eJqdyjRv">Join the Discord Server</a></li>
+<li>🐛 <a href="https://github.com/SS-YYC/Termyx">Open an Issue on GitHub</a></li>
+</ul></body></html><!--EndFragment-->
+</body>
+</html>
