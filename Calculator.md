@@ -1,7 +1,7 @@
 <html>
 <body>
 <!--StartFragment--><html><head></head><body><h1>Calculator</h1>
-<p>The Calculator tool performs basic arithmetic between two numbers. The input order is first number, then operation, then second number.</p>
+<p>The Calculator tool performs arithmetic between two numbers. The input order is first number, then operation, then second number.</p>
 <hr>
 <h2>Launching the Tool</h2>
 <p>From the directory, type:</p>
@@ -14,7 +14,19 @@
 <h2>Usage</h2>
 <pre><code>Please enter your first number:
 &gt; 10
-Please enter the operation you would like to perform (+, -, *, /, **, sqrt, %)
+
+Available operations:
+
++    - addition
+-    - subtraction
+*    - multiplication
+/    - division
+**   - exponentiation
+sqrt - square root
+%    - percentage (num2% of num1)
+//   - floor division (integer division)
+
+Please enter the operation you would like to perform:
 &gt; *
 Please enter your second number:
 &gt; 5
@@ -32,6 +44,7 @@ Division | / | Cannot divide by zero
 Exponent | ** | See restrictions below
 Square Root | sqrt | Applied to the first number only
 Percentage | % | Calculates num2% of num1
+Floor Division | // | Returns the whole number quotient, no remainder. Cannot divide by zero
 
 
 <hr>
@@ -55,6 +68,17 @@ Please enter the percentage you would like to calculate. e.g., 50 for 50%:
 &gt; 25
 Your answer is 50.0
 </code></pre>
+<hr>
+<h2>Floor Division</h2>
+<p><code>//</code> divides two numbers and returns the whole number result, discarding any remainder. For example:</p>
+<pre><code>Please enter your first number:
+&gt; 7
+&gt; //
+Please enter your second number:
+&gt; 2
+Your answer is 3
+</code></pre>
+<p>Regular division of <code>7 / 2</code> would give <code>3.5</code> — floor division discards the <code>.5</code> and returns <code>3</code>.</p>
 <hr>
 <h2>After the Calculation</h2>
 <p>Once a result is displayed, you will be asked:</p>
