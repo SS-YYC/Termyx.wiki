@@ -33,7 +33,7 @@ Termyx currently includes eight tools:
 
 Use the sidebar on the right to navigate. Each tool has its own dedicated page with usage instructions, input details, and examples.
 
-If you're here for the first time and want to get up and running, head to the [[Download](https://claude.ai/chat/Download)](Download) page.
+If you're here for the first time and want to get up and running, head to the [[Download](https://github.com/SS-YYC/Termyx/wiki/Download)](https://github.com/SS-YYC/Termyx/wiki/Download) page.
 
 ---
 
