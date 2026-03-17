@@ -84,8 +84,8 @@ If you're here for the first time and want to get up and running, head to the [[
 
 Run into a bug or have a suggestion?
 
-- 💬 [[Join the Discord Server](https://discord.gg/eJqdyjRv)] — post in the support or feedback channels
-- 🐛 [[Open an Issue on GitHub](https://github.com/SS-YYC/Termyx)] — for bug reports and feature requests
+- 💬 [Join the Discord Server](https://discord.gg/eJqdyjRv) — post in the support or feedback channels
+- 🐛 [Open an Issue on GitHub](https://github.com/SS-YYC/Termyx) — for bug reports and feature requests
 
 ---
 
