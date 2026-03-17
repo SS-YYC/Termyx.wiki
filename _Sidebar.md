@@ -21,4 +21,4 @@
 
 **Project**
 - [GitHub](https://github.com/SS-YYC/Termyx)
-- [Discord](https://discord.gg/eJqdyjRv)
+- [Discord](https://discord.gg/GxPxfjGAef)
