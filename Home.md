@@ -76,7 +76,7 @@ Termyx currently includes nine tools:
 
 Use the sidebar on the right to navigate. Each tool has its own dedicated page with usage instructions, input details, and examples.
 
-If you're here for the first time and want to get up and running, head to the [[Download](https://github.com/SS-YYC/Termyx/wiki/Download)](https://github.com/SS-YYC/Termyx/wiki/Download) page.
+If you're here for the first time and want to get up and running, head to the [[Download](https://github.com/SS-YYC/Termyx/wiki/Download)] page.
 
 ---
 
@@ -84,8 +84,8 @@ If you're here for the first time and want to get up and running, head to the [[
 
 Run into a bug or have a suggestion?
 
-- 💬 [[Join the Discord Server](https://discord.gg/eJqdyjRv)](https://discord.gg/eJqdyjRv) — post in the support or feedback channels
-- 🐛 [[Open an Issue on GitHub](https://github.com/SS-YYC/Termyx)](https://github.com/SS-YYC/Termyx) — for bug reports and feature requests
+- 💬 [[Join the Discord Server](https://discord.gg/eJqdyjRv)] — post in the support or feedback channels
+- 🐛 [[Open an Issue on GitHub](https://github.com/SS-YYC/Termyx)] — for bug reports and feature requests
 
 ---
 
