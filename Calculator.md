@@ -14,9 +14,7 @@
 <h2>Usage</h2>
 <pre><code>Please enter your first number:
 &gt; 10
-
 Available operations:
-
 +    - addition
 -    - subtraction
 *    - multiplication
@@ -25,7 +23,6 @@ Available operations:
 sqrt - square root
 %    - percentage (num2% of num1)
 //   - floor division (integer division)
-
 Please enter the operation you would like to perform:
 &gt; *
 Please enter your second number:
