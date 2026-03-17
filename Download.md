@@ -88,7 +88,7 @@ The app opens and closes immediately | You may have double-clicked main.py. Alwa
 <hr>
 <h2>Still need help?</h2>
 <ul>
-<li>💬 <a href="https://discord.gg/eJqdyjRv">Join the Discord Server</a></li>
+<li>💬 <a href="https://discord.gg/GxPxfjGAef">Join the Discord Server</a></li>
 <li>🐛 <a href="https://github.com/SS-YYC/Termyx">Open an Issue on GitHub</a></li>
 </ul></body></html><!--EndFragment-->
 </body>
