@@ -32,7 +32,7 @@ Pomodoro Timer | Set customizable work and break intervals based on the Pomodoro
 <h2>Support</h2>
 <p>Run into a bug or have a suggestion?</p>
 <ul>
-<li>💬 <a href="https://discord.gg/eJqdyjRv">Join the Discord Server</a> — post in the support or feedback channels</li>
+<li>💬 <a href="https://discord.gg/GxPxfjGAef">Join the Discord Server</a> — post in the support or feedback channels</li>
 <li>🐛 <a href="https://github.com/SS-YYC/Termyx">Open an Issue on GitHub</a> — for bug reports and feature requests</li>
 </ul>
 <hr>
