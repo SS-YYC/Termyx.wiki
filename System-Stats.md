@@ -13,7 +13,11 @@
 <hr>
 <h2>Usage</h2>
 <p>Once launched the monitor will start automatically and display a live readout:</p>
-<pre><code>15/03/2026 02:45:01 PM
+<pre><code>Starting system monitor...
+
+Type 'stop' to exit the system monitor.
+
+15/03/2026 02:45:01 PM
 CPU: 12.0% | RAM: 47.0% | Disk: 63.0% | Battery: 85% +
 
 &gt;
