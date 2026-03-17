@@ -14,30 +14,23 @@
 <h2>Usage</h2>
 <pre><code>How many dice would you like to roll?
 &gt; 2
-
 What type of die? (4, 6, 8, 10, 12, 20, 100)
 &gt; 6
-
 Rolling 2d6...
-
 Die 1:
 ┌─────────┐
 │  ●   ●  │
 │    ●    │
 │  ●   ●  │
 └─────────┘
-
   Rolled: 5
-
 Die 2:
 ┌─────────┐
 │  ●      │
 │         │
 │      ●  │
 └─────────┘
-
   Rolled: 2
-
   Individual rolls: [5, 2]
   Total: 7
 </code></pre>
