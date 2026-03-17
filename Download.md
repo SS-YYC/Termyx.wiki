@@ -23,37 +23,47 @@
 <ol>
 <li>Go to the <a href="https://github.com/SS-YYC/Termyx/releases">Termyx GitHub releases page</a></li>
 <li>Find the latest release at the top of the page</li>
-<li>Under <strong>Assets</strong>, click the <code>.zip</code> file to download it (e.g. <code>Version_1.6.0-stable.zip</code>)</li>
+<li>Under <strong>Assets</strong>, click the <code>.zip</code> file to download it (e.g. <code>Version_1.7.0-stable.zip</code>)</li>
 <li>Once downloaded, right-click the <code>.zip</code> file and select <strong>Extract All</strong> to a location of your choice</li>
 </ol>
 <hr>
 <h2>File Structure</h2>
 <p>After extracting you should see a folder like this:</p>
-<pre><code>Version_1.6.0-stable/
-├── main.py
-├── changelog.md
-└── Tools/
-    ├── __init__.py
-    ├── timer.py
-    ├── stopwatch.py
-    ├── calculator.py
-    ├── tally.py
-    ├── system_stats.py
-    ├── rng.py
-    ├── dice.py
-    └── unit_conv.py
+<pre><code>Version_1.7.0-stable/
+├── termyx.bat
+├── termyx.sh
+└── Termyx/
+    ├── main.py
+    ├── changelog.md
+    └── Tools/
+        ├── __init__.py
+        ├── timer.py
+        ├── stopwatch.py
+        ├── calculator.py
+        ├── tally.py
+        ├── system_stats.py
+        ├── rng.py
+        ├── dice.py
+        ├── unit_conv.py
+        └── pom_tmr.py
 </code></pre>
-<p><code>main.py</code> is the entry point — this is the file you run. The <code>Tools/</code> folder contains each tool as its own Python file.</p>
+<p><code>main.py</code> is the entry point — this is the file you run. The <code>Tools/</code> folder contains each tool as its own Python file. <code>termyx.bat</code> and <code>termyx.sh</code> are launch scripts for Windows and macOS/Linux respectively.</p>
 <blockquote>
 <p><strong>Important:</strong> Do not move, rename, or delete any of these files. The app will not work if the folder structure is changed.</p>
 </blockquote>
 <hr>
 <h2>Running Termyx</h2>
+<p>The easiest way to launch Termyx is to use the included launch scripts:</p>
+<ul>
+<li><strong>Windows</strong> — double-click <code>termyx.bat</code></li>
+<li><strong>macOS / Linux</strong> — run <code>./termyx.sh</code> in your terminal (you may need to run <code>chmod +x termyx.sh</code> first)</li>
+</ul>
+<p>Alternatively, you can launch it manually:</p>
 <ol>
 <li>Open your terminal (Command Prompt or PowerShell on Windows)</li>
-<li>Navigate to the extracted folder using the <code>cd</code> command:</li>
+<li>Navigate to the <code>Termyx/</code> folder inside the extracted zip:</li>
 </ol>
-<pre><code>cd C:\Users\YourName\Downloads\Version_1.6.0-stable
+<pre><code>cd C:\Users\YourName\Downloads\Version_1.7.0-stable\Termyx
 </code></pre>
 <ol start="3">
 <li>Run the app:</li>
@@ -68,7 +78,7 @@ Problem | Fix
 -- | --
 python is not recognized | Python is not on your PATH. Reinstall from python.org and check "Add Python to PATH" during setup. Alternatively try python3 instead of python.
 ModuleNotFoundError: No module named 'psutil' | Run pip install psutil in your terminal and try again.
-ModuleNotFoundError: No module named 'Tools' | You are running main.py from the wrong directory. Navigate inside the Version_x.x.x-stable folder first: cd C:\path\to\Version_1.6.0-stable then run python main.py.
+ModuleNotFoundError: No module named 'Tools' | You are running main.py from the wrong directory. Navigate inside the Termyx/ folder first: cd C:\path\to\Version_1.7.0-stable\Termyx then run python main.py.
 The app opens and closes immediately | You may have double-clicked main.py. Always run it from the terminal with python main.py.
 
 
