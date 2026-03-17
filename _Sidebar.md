@@ -1,6 +1,6 @@
 ## Termyx Wiki
 
-**[[Home](https://github.com/SS-YYC/Termyx/wiki/Home)](https://github.com/SS-YYC/Termyx/wiki/Home)**
+**[[Home](https://github.com/SS-YYC/Termyx/wiki/Home)]**
 
 **[[Download](https://github.com/SS-YYC/Termyx/wiki/Download)](https://github.com/SS-YYC/Termyx/wiki/Download)**
 
