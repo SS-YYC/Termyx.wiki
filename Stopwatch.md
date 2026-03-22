@@ -25,19 +25,22 @@ quit | Exits the stopwatch and returns to the directory
 <hr>
 <h2>Usage</h2>
 <pre><code>Commands: start | stop | reset | quit
-
 &gt; start
 Started.
-
 Elapsed: 5 seconds
 &gt; stop
 Stopped at 5 seconds.
-
 &gt; reset
 Reset.
-
 &gt; quit
 </code></pre>
+<hr>
+<h2>Colours</h2>
+<ul>
+<li>The elapsed time readout displays in <strong>cyan</strong> while the stopwatch is running</li>
+<li><code>Started.</code>, <code>Stopped at X seconds.</code> and <code>Reset.</code> display in <strong>green</strong></li>
+<li>Error messages such as <code>Already running.</code> and <code>Stop before resetting.</code> display in <strong>red</strong></li>
+</ul>
 <hr>
 <h2>Notes</h2>
 <blockquote>
