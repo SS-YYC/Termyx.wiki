@@ -4,6 +4,9 @@
 
 **[Download](Download)**
 
+**[Using Termyx](Using-Termyx)**
+
+
 ---
 
 **Tools**
