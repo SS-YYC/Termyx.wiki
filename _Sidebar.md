@@ -16,6 +16,7 @@
 - [Dice Roller](Dice-Roller)
 - [Unit Converter](Unit-Converter)
 - [Pomodoro Timer](Pomodoro-Timer)
+- [Coin Flip](Coin-Flip)
 
 ---
 
