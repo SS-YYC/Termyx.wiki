@@ -59,6 +59,17 @@ d100 | 100
 <h2>Multiple Dice</h2>
 <p>When rolling more than one die, each die is rolled and animated individually. After all dice have been rolled, the individual results and the total are displayed.</p>
 <hr>
+<h2>Colours</h2>
+<ul>
+<li>The spinning d6 animation displays in <strong>cyan</strong>, landing on the final result in <strong>green</strong></li>
+<li>The spinner animation for non-d6 dice displays in <strong>cyan</strong></li>
+<li><code>Rolling Xd...</code> displays in <strong>cyan</strong></li>
+<li><code>Die X:</code> labels display in <strong>yellow</strong></li>
+<li>Individual roll results display in <strong>green</strong></li>
+<li>Individual rolls list and total display in <strong>cyan</strong> and <strong>green</strong> respectively</li>
+<li>Error messages display in <strong>red</strong></li>
+</ul>
+<hr>
 <h2>Notes</h2>
 <blockquote>
 <p><strong>Note:</strong> The d6 animation uses the die face visually — the face shown always corresponds to a value between 1 and 6 regardless of the die type. For all non-d6 dice the spinner is used instead.</p>
