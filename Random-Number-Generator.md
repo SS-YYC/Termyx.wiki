@@ -19,6 +19,7 @@ Enter the upper limit number:
 Your random number is: 42
 </code></pre>
 <p>Both the lower and upper limits are <strong>inclusive</strong>, meaning they can appear as a result.</p>
+<p>Negative numbers are supported — just make sure the upper limit is still greater than the lower limit.</p>
 <hr>
 <h2>Inputs</h2>
 
@@ -34,6 +35,12 @@ Upper limit | Whole number | Must be greater than the lower limit
 <blockquote>
 <p><strong>Note:</strong> The lower and upper limits cannot be equal — the upper limit must always be strictly greater than the lower limit.</p>
 </blockquote>
+<hr>
+<h2>Colours</h2>
+<ul>
+<li>The result displays in <strong>green</strong></li>
+<li>Error messages such as invalid input and limit order errors display in <strong>red</strong></li>
+</ul>
 <hr>
 <h2>After the Result</h2>
 <p>Once a number is generated, you will be asked:</p>
