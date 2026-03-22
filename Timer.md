@@ -14,7 +14,7 @@
 <hr>
 <h2>Modes</h2>
 <h3>Countdown (<code>cd</code>)</h3>
-<p>Counts down from a specified number of minutes to zero, displaying a live MM:SS readout. When the timer reaches zero, the app prints <code>Completed!</code> and sounds a beep five times to alert you.</p>
+<p>Counts down from a specified number of minutes to zero, displaying a live MM:SS readout in cyan. When the timer reaches zero, the app prints <code>Completed!</code> in green and sounds a beep five times to alert you.</p>
 <p><strong>Usage:</strong></p>
 <pre><code>Timer modes: countdown (cd) | interval (int)
 &gt; cd
