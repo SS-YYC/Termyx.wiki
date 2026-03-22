@@ -113,8 +113,8 @@ if again not in ("y", "yes"):
 <hr>
 <h2>Questions or Contributions</h2>
 <ul>
-<li>💬 <a href="https://discord.gg/GxPxfjGAef">Join the Discord Server</a></li>
-<li>🐛 <a href="https://github.com/SS-YYC/Termyx">Open an Issue on GitHub</a></li>
+<li><a href="https://discord.gg/GxPxfjGAef">Join the Discord Server</a></li>
+<li><a href="https://github.com/SS-YYC/Termyx">Open an Issue on GitHub</a></li>
 </ul></body></html><!--EndFragment-->
 </body>
 </html>
