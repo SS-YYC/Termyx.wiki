@@ -23,6 +23,6 @@
 
 ---
 
-**Project**
+**Contribute**
 - [GitHub](https://github.com/SS-YYC/Termyx)
 - [Discord](https://discord.gg/GxPxfjGAef)
