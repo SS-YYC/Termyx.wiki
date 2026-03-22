@@ -14,7 +14,6 @@
 <h2>Usage</h2>
 <pre><code>Welcome to the Pomodoro Timer!
 Hit Enter to use the default value for any setting.
-
 Work period duration in minutes (default: 25):
 &gt; 
 Short break duration in minutes (default: 5):
@@ -23,10 +22,8 @@ Long break duration in minutes (default: 15):
 &gt; 
 Number of Pomodoros to complete (default: 4):
 &gt; 
-
 Set: 25.0 min work | 5.0 min short break | 15.0 min long break | 4 Pomodoros
 Starting in 3 seconds...
-
 Pomodoro 1 of 4 — Work session starting!
 24:59 remaining.
 </code></pre>
@@ -54,6 +51,21 @@ Number of Pomodoros | 4 | Total number of work sessions to complete
 </code></pre>
 <p>After every 4th Pomodoro a long break is triggered instead of a short one. Once all Pomodoros are complete the timer ends without a final break.</p>
 <p>A live MM:SS countdown is displayed during each work and break session, and five audio beeps sound at the end of each session to alert you.</p>
+<p>When all Pomodoros are complete, a productivity summary is shown displaying the total time worked, number of short and long breaks taken, and total break time. For example, a default 4-Pomodoro session would show:</p>
+<pre><code>All Pomodoros complete! Great work!
+You worked for a total of 100.0 minutes, and took 3 short breaks and 1 long breaks - for a total of 30.0 minutes of break time. Enjoy your well-earned rest!
+</code></pre>
+<hr>
+<h2>Colours</h2>
+<ul>
+<li>The session settings summary displays in <strong>cyan</strong></li>
+<li>Pomodoro session labels (<code>Pomodoro X of X — Work session starting!</code>) display in <strong>yellow</strong></li>
+<li>Break prompts (<code>Time for a short/long break!</code>) display in <strong>yellow</strong></li>
+<li>The MM:SS countdown displays in <strong>cyan</strong></li>
+<li><code>All Pomodoros complete! Great work!</code> and the productivity summary display in <strong>green</strong></li>
+<li><code>Break over — get back to work!</code> displays in <strong>green</strong></li>
+<li>Error messages display in <strong>red</strong></li>
+</ul>
 <hr>
 <h2>Notes</h2>
 <blockquote>
