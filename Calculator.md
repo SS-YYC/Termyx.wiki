@@ -77,6 +77,13 @@ Your answer is 3
 </code></pre>
 <p>Regular division of <code>7 / 2</code> would give <code>3.5</code> — floor division discards the <code>.5</code> and returns <code>3</code>.</p>
 <hr>
+<h2>Colours</h2>
+<ul>
+<li>The operations list header displays in <strong>yellow</strong></li>
+<li>Results display in <strong>green</strong></li>
+<li>Error messages such as invalid operations and divide by zero display in <strong>red</strong></li>
+</ul>
+<hr>
 <h2>After the Calculation</h2>
 <p>Once a result is displayed, you will be asked:</p>
 <pre><code>Do this again? (y/n):
