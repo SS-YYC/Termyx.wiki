@@ -24,9 +24,7 @@ Once launched, simply press **Enter** to increment the count by 1. The current c
 ```
 Hit enter to increase the count by 1. To end the counter, type 'stop':
 The count is currently at 1.
-
 The count is currently at 2.
-
 The count is currently at 3.
 ```
 
@@ -36,6 +34,13 @@ To stop counting, type `stop` and press Enter. The final count will be displayed
 stop
 Final count: 3
 ```
+
+---
+
+## Colours
+
+- The current count displays in **cyan**
+- The final count displays in **green**
 
 ---
 
