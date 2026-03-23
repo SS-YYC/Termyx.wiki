@@ -1,6 +1,6 @@
-# Coin Flip
+# Coin Flipper
 
-The Coin Flip tool flips a virtual coin with a spinner animation and returns either Heads or Tails.
+The Coin Flipper tool flips a virtual coin with a spinner animation and returns either Heads or Tails.
 
 ---
 
@@ -22,7 +22,7 @@ or
 Once launched, simply press **Enter** to flip the coin. A spinner animation plays for 2 seconds before the result is displayed.
 
 ```
-Welcome to the Coin Flip!
+Welcome to the Coin Flipper!
 Press Enter to flip the coin...
 Heads!
 ```
