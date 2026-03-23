@@ -22,8 +22,8 @@ Long break duration in minutes (default: 15):
 &gt; 
 Number of Pomodoros to complete (default: 4):
 &gt; 
-Set: 25.0 min work | 5.0 min short break | 15.0 min long break | 4 Pomodoros
-Starting in 3 seconds...
+Set: You'll be working for 25.0 minutes with your short break being 5.0 minutes long and your long break being 15.0 minutes long. This will repeat for 4 Pomodoros.
+Starting in 3...
 Pomodoro 1 of 4 — Work session starting!
 24:59 remaining.
 </code></pre>
@@ -53,7 +53,7 @@ Number of Pomodoros | 4 | Total number of work sessions to complete
 <p>A live MM:SS countdown is displayed during each work and break session, and five audio beeps sound at the end of each session to alert you.</p>
 <p>When all Pomodoros are complete, a productivity summary is shown displaying the total time worked, number of short and long breaks taken, and total break time. For example, a default 4-Pomodoro session would show:</p>
 <pre><code>All Pomodoros complete! Great work!
-You worked for a total of 100.0 minutes, and took 3 short breaks and 1 long breaks - for a total of 30.0 minutes of break time. Enjoy your well-earned rest!
+You worked for a total of 100.0 minutes, and took 2 short breaks and 1 long breaks - for a total of 25.0 minutes of break time. Enjoy your well-earned rest!
 </code></pre>
 <hr>
 <h2>Colours</h2>
