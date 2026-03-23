@@ -10,7 +10,7 @@
 |_   _|__ _ __ _ __ ___  _   ___  __
   | |/ _ \ '__| '_ ` _ \| | | \ \/ /
   | |  __/ |  | | | | | | |_| |&gt;  &lt; 
-  |_|\___|_|  |_| |_| |_|\__, /_/\_\  v.1.8.0
+  |_|\___|_|  |_| |_| |_|\__, /_/\_\  v.1.8.1
                          |___/ 
 a CLI toolkit by SS-YYC.
 Welcome to Termyx! Press CTRL + C at any time to quit.
@@ -32,7 +32,7 @@ Press Enter to continue. Commands: changelog (cl) | help (h)
 - Timer (tmr)
 - Calculator (calc)
 - Tally Counter (tly)
-- System Stats (sys)
+- System Monitor (sys)
 - Random Number Generator (rng)
 - Dice Roller (dice)
 - Unit Converter (uc)
