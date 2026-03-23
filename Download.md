@@ -23,13 +23,13 @@
 <ol>
 <li>Go to the <a href="https://github.com/SS-YYC/Termyx/releases">Termyx GitHub releases page</a></li>
 <li>Find the latest release at the top of the page</li>
-<li>Under <strong>Assets</strong>, click the <code>.zip</code> file to download it (e.g. <code>Version_1.8.0-stable.zip</code>)</li>
+<li>Under <strong>Assets</strong>, click the <code>.zip</code> file to download it (e.g. <code>Version_1.8.1-stable.zip</code>)</li>
 <li>Once downloaded, right-click the <code>.zip</code> file and select <strong>Extract All</strong> to a location of your choice</li>
 </ol>
 <hr>
 <h2>File Structure</h2>
 <p>After extracting you should see a folder like this:</p>
-<pre><code>Version_1.8.0-stable/
+<pre><code>Version_1.8.1-stable/
 ├── termyx.bat
 ├── termyx.sh
 └── Termyx/
@@ -42,7 +42,7 @@
         ├── stopwatch.py
         ├── calculator.py
         ├── tally.py
-        ├── system_stats.py
+        ├── system_monitor.py
         ├── rng.py
         ├── dice.py
         ├── unit_conv.py
@@ -65,7 +65,7 @@
 <li>Open your terminal (Command Prompt or PowerShell on Windows)</li>
 <li>Navigate to the <code>Termyx/</code> folder inside the extracted zip:</li>
 </ol>
-<pre><code>cd C:\Users\YourName\Downloads\Version_1.8.0-stable\Termyx
+<pre><code>cd C:\Users\YourName\Downloads\Version_1.8.1-stable\Termyx
 </code></pre>
 <ol start="3">
 <li>Run the app:</li>
@@ -80,7 +80,7 @@ Problem | Fix
 -- | --
 python is not recognized | Python is not on your PATH. Reinstall from python.org and check "Add Python to PATH" during setup. Alternatively try python3 instead of python.
 ModuleNotFoundError: No module named 'psutil' | Run pip install psutil in your terminal and try again.
-ModuleNotFoundError: No module named 'Tools' | You are running main.py from the wrong directory. Navigate inside the Termyx/ folder first: cd C:\path\to\Version_1.8.0-stable\Termyx then run python main.py.
+ModuleNotFoundError: No module named 'Tools' | You are running main.py from the wrong directory. Navigate inside the Termyx/ folder first: cd C:\path\to\Version_1.8.1-stable\Termyx then run python main.py.
 The app opens and closes immediately | You may have double-clicked main.py. Always run it from the terminal with python main.py.
 
 
