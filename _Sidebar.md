@@ -14,7 +14,7 @@
 - [Stopwatch](Stopwatch)
 - [Calculator](Calculator)
 - [Tally Counter](Tally-Counter)
-- [System Stats](System-Stats)
+- [System Monitor](System-Monitor)
 - [Random Number Generator](Random-Number-Generator)
 - [Dice Roller](Dice-Roller)
 - [Unit Converter](Unit-Converter)
