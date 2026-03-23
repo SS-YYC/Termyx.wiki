@@ -17,7 +17,7 @@ Timer | Countdown timer in minutes with an interval mode for stepping through a 
 Stopwatch | Track elapsed time with start, stop, and reset
 Calculator | Arithmetic including exponents, floor division, square root, and percentage
 Tally Counter | Increment a count by pressing Enter
-System Stats | Live CPU, RAM, disk, and battery monitor with the current date and time
+System Monitor | Live CPU, RAM, disk, and battery monitor with the current date and time
 Random Number Generator | Generate a random number between any two limits
 Dice Roller | Roll virtual dice with animated d6 faces
 Unit Converter | Convert between metric units of length, mass, and temperature
