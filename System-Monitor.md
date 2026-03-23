@@ -1,11 +1,11 @@
 <html>
 <body>
-<!--StartFragment--><html><head></head><body><h1>System Stats</h1>
-<p>The System Stats tool monitors your system in real time, updating every 0.5 seconds directly in the terminal.</p>
+<!--StartFragment--><html><head></head><body><h1>System Monitor</h1>
+<p>The System Monitor tool monitors your system in real time, updating every 0.5 seconds directly in the terminal.</p>
 <hr>
 <h2>Launching the Tool</h2>
 <p>From the directory, type:</p>
-<pre><code>&gt; system stats
+<pre><code>&gt; system monitor
 </code></pre>
 <p>or</p>
 <pre><code>&gt; sys
@@ -13,7 +13,7 @@
 <hr>
 <h2>Usage</h2>
 <p>Once launched the monitor will start automatically and display a live readout:</p>
-<pre><code>Starting system monitor...
+<pre><code>Welcome to the System Monitor!
 Type 'stop' to exit the system monitor.
 15/03/2026 02:45:01 PM
 CPU: 12.0% | RAM: 47.0% | Disk: 63.0% | Battery: 85% +
@@ -49,7 +49,7 @@ Battery | Battery charge percentage and plugged in status (+ plugged in, - not p
 </ul>
 <hr>
 <h2>Prerequisites</h2>
-<p>System Stats requires the <code>psutil</code> library. If you haven't installed it yet, run:</p>
+<p>System Monitor requires the <code>psutil</code> library. If you haven't installed it yet, run:</p>
 <pre><code>pip install psutil
 </code></pre>
 <hr>
