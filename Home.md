@@ -2,7 +2,7 @@
 <body>
 <!--StartFragment--><html><head></head><body><h1>Welcome to the Termyx Wiki</h1>
 <p><strong>Termyx</strong> is a lightweight, all-in-one command-line interface (CLI) application built in Python, designed for quick, practical tasks directly from your terminal.</p>
-<p>Current stable version: <strong>1.8.1</strong></p>
+<p>Current stable version: <strong>1.9.0</strong></p>
 <hr>
 <h2>What is Termyx?</h2>
 <p>Termyx is a collection of everyday utility tools that run entirely inside your terminal. No installation wizard, no GUI, no bloat — just open a terminal, run a Python script, and get things done.</p>
@@ -22,7 +22,7 @@ Random Number Generator | Generate a random number between any two limits
 Dice Roller | Roll virtual dice with animated d6 faces
 Unit Converter | Convert between metric units of length, mass, and temperature
 Pomodoro Timer | Set customizable work and break intervals based on the Pomodoro Technique
-Coin Flip | Flip a virtual coin with a spinner animation
+Coin Flipper | Flip a virtual coin with a spinner animation
 
 
 <hr>
