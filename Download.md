@@ -29,7 +29,7 @@
 <hr>
 <h2>File Structure</h2>
 <p>After extracting you should see a folder like this:</p>
-<pre><code>Version_1.8.1-stable/
+<pre><code>Version_1.9.1-stable/
 ├── termyx.bat
 ├── termyx.sh
 └── Termyx/
